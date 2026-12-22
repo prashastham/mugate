@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>mugate</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>mugate</h1>
+      <p>No decoder yet. Use the sliders to stand in for the model and the motion sensor.</p>
+      <output id="command" for="p-right motion"></output>
+      <p id="reason"></p>
+      <label>
+        Probability of right <span id="p-right-value"></span>
+        <input id="p-right" type="range" min="0" max="1" step="0.01" value="0.5" />
+      </label>
+      <label>
+        Head motion <span id="motion-value"></span>
+        <input id="motion" type="range" min="0" max="1" step="0.01" value="0" />
+      </label>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

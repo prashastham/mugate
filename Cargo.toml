@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = ["crates/dsp-core", "crates/dsp-py", "crates/dsp-wasm"]
+# Plain `cargo test` only touches the core. The bindings are built with
+# maturin (Python) and wasm-pack (browser) instead.
+default-members = ["crates/dsp-core"]
+
+[profile.release]
+lto = true

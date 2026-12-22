@@ -1,0 +1,13 @@
+[package]
+name = "dsp-py"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "mugate_dsp"
+crate-type = ["cdylib"]
+
+[dependencies]
+dsp-core = { path = "../dsp-core" }
+numpy = "0.30.0"
+pyo3 = { version = "0.30.1", features = ["extension-module"] }
